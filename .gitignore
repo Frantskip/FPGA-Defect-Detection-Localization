@@ -1,0 +1,41 @@
+# Pango Design Suite / Fabric Compiler generated files
+10_HDMI_DDR3_OV5640_test/compile/
+10_HDMI_DDR3_OV5640_test/synthesize/
+10_HDMI_DDR3_OV5640_test/device_map/
+10_HDMI_DDR3_OV5640_test/place_route/
+10_HDMI_DDR3_OV5640_test/report_timing/
+10_HDMI_DDR3_OV5640_test/generate_bitstream/
+10_HDMI_DDR3_OV5640_test/log/
+10_HDMI_DDR3_OV5640_test/logbackup/
+10_HDMI_DDR3_OV5640_test/constraint_backup/
+10_HDMI_DDR3_OV5640_test/impl.tcl
+10_HDMI_DDR3_OV5640_test/*.log
+10_HDMI_DDR3_OV5640_test/*.pds.bak
+**/generate.log
+
+# Tool databases, reports, netlists and programming files
+*.db
+*.pvf
+*.adf
+*.snr
+*.vm
+*.sbit
+*.sfc
+*.smsk
+*.bgr
+*.cmr
+*.dmr
+*.pcf
+*.prt
+*.prr
+*.rtr
+*.rtp
+*.netlist
+*.log
+
+# Local editor / operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
